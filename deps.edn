@@ -1,7 +1,7 @@
 {:paths ["src" "resources"]
 
  :deps
- {org.clojure/clojure           {:mvn/version "1.12.6"}
+ {org.clojure/clojure           {:mvn/version "1.12.8"}
 
   ;; hive-addon — IAddon protocol + command contribution to the host's `code` tool
   io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
@@ -9,7 +9,7 @@
   ;; hive-dsl — Result monad
   io.github.hive-agi/hive-dsl   {:mvn/version "0.8.4"}
 
-  metosin/malli                 {:mvn/version "0.20.3"}
+  metosin/malli                 {:mvn/version "0.20.4"}
 
   ;; `elm make --report=json` decoding
   org.clojure/data.json         {:mvn/version "2.5.2"}
