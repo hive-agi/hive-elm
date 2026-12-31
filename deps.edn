@@ -4,10 +4,10 @@
  {org.clojure/clojure           {:mvn/version "1.12.8"}
 
   ;; hive-addon — IAddon protocol + command contribution to the host's `code` tool
-  io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
+  io.github.hive-agi/hive-addon {:mvn/version "1.1.19"}
 
   ;; hive-dsl — Result monad
-  io.github.hive-agi/hive-dsl   {:mvn/version "0.8.4"}
+  io.github.hive-agi/hive-dsl   {:mvn/version "0.8.6"}
 
   metosin/malli                 {:mvn/version "0.20.4"}
 
