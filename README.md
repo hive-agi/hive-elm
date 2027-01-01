@@ -1,5 +1,14 @@
 # hive-elm
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-elm.svg)](https://clojars.org/io.github.hive-agi/hive-elm)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-elm)](https://cljdoc.org/d/io.github.hive-agi/hive-elm/CURRENT)
+[![release](https://github.com/hive-agi/hive-elm/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-elm/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
+
 Elm build watching as a hive IAddon. It runs `elm make --report=json`, turns
 the compiler's report into values, and shouts each new failure on the
 hivemind, so a model working on an Elm project hears that the build broke
